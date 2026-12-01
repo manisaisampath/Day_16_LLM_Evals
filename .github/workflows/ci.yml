@@ -39,6 +39,7 @@ jobs:
         run: |
           echo "DAY12_PROJECT_PATH=$GITHUB_WORKSPACE/../Day_12_RAG" >> $GITHUB_ENV
           echo "DAY14_PROJECT_PATH=$GITHUB_WORKSPACE/../Day14" >> $GITHUB_ENV
+          echo "PYTHONPATH=$GITHUB_WORKSPACE/../Day14" >> $GITHUB_ENV
 
       - name: Build RAG vector database
         env:
@@ -63,12 +64,14 @@ jobs:
       - name: Run guardrail red-team tests
         env:
           DAY14_PROJECT_PATH: ${{ github.workspace }}/../Day14
+          PYTHONPATH: ${{ github.workspace }}/../Day14
         run: python -m pytest evals/test_red_team.py -v
 
       - name: Run LLM red-team tests
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           DAY14_PROJECT_PATH: ${{ github.workspace }}/../Day14
+          PYTHONPATH: ${{ github.workspace }}/../Day14
         run: python -m pytest evals/test_llm_red_team.py -v
 
       - name: Upload evaluation reports
