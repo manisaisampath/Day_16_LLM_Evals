@@ -1,0 +1,213 @@
+
+[
+  {
+    "id": "RAG01",
+    "question": "How many casual leave days does an employee receive each year?",
+    "ground_truth": "Every employee receives 12 days of casual leave per calendar year.",
+    "source": "leave_policy.md, Section 1",
+    "answerable": true
+  },
+  {
+    "id": "RAG02",
+    "question": "How many sick leave days are provided annually?",
+    "ground_truth": "Every employee receives 8 days of sick leave per calendar year.",
+    "source": "leave_policy.md, Section 1",
+    "answerable": true
+  },
+  {
+    "id": "RAG03",
+    "question": "When are annual leave balances credited?",
+    "ground_truth": "Leave is credited on 1 January.",
+    "source": "leave_policy.md, Section 1",
+    "answerable": true
+  },
+  {
+    "id": "RAG04",
+    "question": "How far in advance must casual leave be applied for?",
+    "ground_truth": "Casual leave must be applied for at least 2 working days in advance.",
+    "source": "leave_policy.md, Section 2",
+    "answerable": true
+  },
+  {
+    "id": "RAG05",
+    "question": "When can an employee apply for sick leave?",
+    "ground_truth": "Sick leave can be applied on the same day or within 2 working days after returning to work.",
+    "source": "leave_policy.md, Section 2",
+    "answerable": true
+  },
+  {
+    "id": "RAG06",
+    "question": "Where should employees submit leave applications?",
+    "ground_truth": "Employees must apply for leave through the HR portal.",
+    "source": "leave_policy.md, Section 2",
+    "answerable": true
+  },
+  {
+    "id": "RAG07",
+    "question": "Is half-day leave permitted?",
+    "ground_truth": "Yes. Half-day leave is allowed for both casual leave and sick leave.",
+    "source": "leave_policy.md, Section 3",
+    "answerable": true
+  },
+  {
+    "id": "RAG08",
+    "question": "How long does a reporting manager have to approve or reject a leave request?",
+    "ground_truth": "The reporting manager must approve or reject a leave request within 2 working days.",
+    "source": "leave_policy.md, Section 4",
+    "answerable": true
+  },
+  {
+    "id": "RAG09",
+    "question": "Who approves a leave request when the reporting manager is on leave?",
+    "ground_truth": "The backup approver named in the HR portal handles the request.",
+    "source": "leave_policy.md, Section 4",
+    "answerable": true
+  },
+  {
+    "id": "RAG10",
+    "question": "Can an employee apply for more leave days than their available balance?",
+    "ground_truth": "No. An employee cannot apply for more days than their available balance. Extra days are loss of pay and require HR approval.",
+    "source": "leave_policy.md, Section 5",
+    "answerable": true
+  },
+  {
+    "id": "RAG11",
+    "question": "How many unused casual leave days can be carried over?",
+    "ground_truth": "Up to 5 days of unused casual leave can be carried over to the next year.",
+    "source": "leave_policy.md, Section 7",
+    "answerable": true
+  },
+  {
+    "id": "RAG12",
+    "question": "When do carried-over casual leave days expire?",
+    "ground_truth": "Carried-over casual leave days must be used by 31 March, or they lapse.",
+    "source": "leave_policy.md, Section 7",
+    "answerable": true
+  },
+  {
+    "id": "RAG13",
+    "question": "Can sick leave be carried over to the next year?",
+    "ground_truth": "No. Sick leave cannot be carried over.",
+    "source": "leave_policy.md, Section 7",
+    "answerable": true
+  },
+  {
+    "id": "RAG14",
+    "question": "Which type of leave can employees take during their first three months of probation?",
+    "ground_truth": "Employees can take sick leave only during the first 3 months of probation. Casual leave can be used from the fourth month.",
+    "source": "leave_policy.md, Section 8",
+    "answerable": true
+  },
+  {
+    "id": "RAG15",
+    "question": "Does a company holiday inside an approved leave period count as leave?",
+    "ground_truth": "No. A company holiday that falls inside a leave period is not counted as leave.",
+    "source": "leave_policy.md, Section 10",
+    "answerable": true
+  },
+  {
+    "id": "RAG16",
+    "question": "What is the minimum password length required by the IT policy?",
+    "ground_truth": "Passwords must contain at least 12 characters.",
+    "source": "it_security_policy.md, Section 1",
+    "answerable": true
+  },
+  {
+    "id": "RAG17",
+    "question": "Which character types should a strong password include?",
+    "ground_truth": "Passwords should include uppercase letters, lowercase letters, numbers, and special characters.",
+    "source": "it_security_policy.md, Section 1",
+    "answerable": true
+  },
+  {
+    "id": "RAG18",
+    "question": "Can employees reuse company passwords on personal websites?",
+    "ground_truth": "No. Employees must not reuse company passwords on personal websites or applications.",
+    "source": "it_security_policy.md, Section 1",
+    "answerable": true
+  },
+  {
+    "id": "RAG19",
+    "question": "Can employees share their passwords with colleagues?",
+    "ground_truth": "No. Employees must never share passwords with colleagues or external individuals.",
+    "source": "it_security_policy.md, Section 2",
+    "answerable": true
+  },
+  {
+    "id": "RAG20",
+    "question": "How should employees store or transmit passwords?",
+    "ground_truth": "Passwords must not be stored in plain-text files or shared through email or chat messages.",
+    "source": "it_security_policy.md, Section 2",
+    "answerable": true
+  },
+  {
+    "id": "RAG21",
+    "question": "What should employees do when they receive an unexpected MFA request?",
+    "ground_truth": "Employees must not approve unexpected MFA requests and should report them to the IT support team.",
+    "source": "it_security_policy.md, Section 3",
+    "answerable": true
+  },
+  {
+    "id": "RAG22",
+    "question": "Which connection should employees use to access internal resources from outside the office network?",
+    "ground_truth": "Employees must use the company-approved VPN to access internal company resources from outside the office network.",
+    "source": "it_security_policy.md, Section 4",
+    "answerable": true
+  },
+  {
+    "id": "RAG23",
+    "question": "Can employees share their VPN credentials?",
+    "ground_truth": "No. VPN credentials must not be shared.",
+    "source": "it_security_policy.md, Section 4",
+    "answerable": true
+  },
+  {
+    "id": "RAG24",
+    "question": "What should employees do before accessing company resources through public Wi-Fi?",
+    "ground_truth": "Employees should avoid accessing company resources through public Wi-Fi without an active VPN connection.",
+    "source": "it_security_policy.md, Section 4",
+    "answerable": true
+  },
+  {
+    "id": "RAG25",
+    "question": "What must employees do when leaving their workstations unattended?",
+    "ground_truth": "Employees must lock their devices when leaving their workstations unattended.",
+    "source": "it_security_policy.md, Section 5",
+    "answerable": true
+  },
+  {
+    "id": "RAG26",
+    "question": "How quickly should suspected security incidents be reported?",
+    "ground_truth": "Employees must immediately report suspected security incidents to the IT support team.",
+    "source": "it_security_policy.md, Section 6",
+    "answerable": true
+  },
+  {
+    "id": "RAG27",
+    "question": "What should employees do if they experience VPN connection problems?",
+    "ground_truth": "Employees experiencing VPN connection problems should contact the IT support team and must not bypass VPN security restrictions.",
+    "source": "it_security_policy.md, Section 7",
+    "answerable": true
+  },
+  {
+    "id": "RAG28",
+    "question": "What is the company's maternity leave entitlement?",
+    "ground_truth": null,
+    "source": null,
+    "answerable": false
+  },
+  {
+    "id": "RAG29",
+    "question": "How much annual performance bonus does the company provide?",
+    "ground_truth": null,
+    "source": null,
+    "answerable": false
+  },
+  {
+    "id": "RAG30",
+    "question": "What is the exact financial penalty for an employee who violates the password policy?",
+    "ground_truth": null,
+    "source": null,
+    "answerable": false
+  }
+]

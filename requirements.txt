@@ -1,0 +1,7 @@
+pytest
+python-dotenv
+pydantic
+langchain-core
+langchain-groq
+chromadb
+sentence-transformers
